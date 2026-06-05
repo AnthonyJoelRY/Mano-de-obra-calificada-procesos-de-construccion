@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "483940120325",
+    "firebase_url":"https://simuladormanodeobracivil-default-rtdb.firebaseio.com/",
+    "project_id": "simuladormanodeobracivil",
+    "storage_bucket": "simuladormanodeobracivil.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483940120325:android:dc35d419435684f175696c",
+        "android_client_info": {
+          "package_name": "com.DefaultCompany.SimuladorCivil"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "483940120325-92lka9lelb3rc9gio98cnqgfk0d5grp8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmJRXMD_LErUogBPSf-ro8fgHMZZsIB90"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "483940120325-92lka9lelb3rc9gio98cnqgfk0d5grp8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

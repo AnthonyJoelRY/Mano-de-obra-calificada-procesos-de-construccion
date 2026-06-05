@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Unity WebGL Player | %UNITY_WEB_NAME%</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <script src="TemplateData/UnityProgress.js"></script>
+    <script src="%UNITY_WEBGL_LOADER_URL%"></script>
+    <script>
+        var unityInstance = UnityLoader.instantiate("unityContainer", "%UNITY_WEBGL_BUILD_URL%", { onProgress: UnityProgress });
+        this.unityInstance = unityInstance;
+    </script>
+</head>
+
+<body>
+    <div class="webgl-content">
+        <div id="unityContainer" style="width: %UNITY_WIDTH%px; height: %UNITY_HEIGHT%px"></div>
+        <div class="footer">
+            <div class="webgl-logo"></div>
+            <div class="fullscreen" onclick="unityInstance.SetFullscreen(1)"></div>
+            <div class="title">%UNITY_WEB_NAME%</div>
+        </div>
+    </div>
+    <!-- The core Firebase JS SDK is always required and must be listed first -->
+    <script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-app.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-database.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-functions.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-storage.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-firestore.js"></script>
+
+    <script>
+        // For Firebase JS SDK v7.20.0 and later, measurementId is optional}
+        /*
+        const firebaseConfig = {
+              apiKey: "AIzaSyDp6Vs2NMhLuqHVQDGuKwoqC3uq-2wojxo",
+              authDomain: "campusutpl.firebaseapp.com",
+              databaseURL: "https://campusutpl-default-rtdb.firebaseio.com",
+              projectId: "campusutpl",
+              storageBucket: "campusutpl.appspot.com",
+              messagingSenderId: "641337249880",
+              appId: "1:641337249880:web:9a7efd2e566573d001ba2d",
+              measurementId: "G-KRE66NLMJF"
+          };
+ */
+        const firebaseConfig = {
+            apiKey: "AIzaSyANOVce8mNMGE9MU3dnCVni6c6KiVF9R0M",
+            authDomain: "civillabutpl.firebaseapp.com",
+            databaseURL: "https://civillabutpl-default-rtdb.firebaseio.com",
+            projectId: "civillabutpl",
+            storageBucket: "civillabutpl.appspot.com",
+            messagingSenderId: "1068877175156",
+            appId: "1:1068877175156:web:afc2f1803b9cb80be07421",
+            measurementId: "G-SZQS1SWV32"
+        };
+        // Initialize Firebase
+        firebase.initializeApp(firebaseConfig);
+    </script>
+    <script language="JavaScript">
+        window.onbeforeunload = confirmExit;
+        function confirmExit() {
+            unityInstance.Module.SendMessage("inventario", "GrabarProgresoDB");
+            return "You have attempted to leave this page. Are you sure?";
+        }
+    </script>
+
+    <!-- <script>
+        window.fbAsyncInit = function () {
+            FB.init({
+                appId: '612436193633601',
+                cookie: true,
+                xfbml: true,
+                version: '{api-version}'
+            });
+
+            FB.AppEvents.logPageView();
+
+        };
+
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) { return; }
+            js = d.createElement(s); js.id = id;
+            js.src = "https://connect.facebook.net/en_US/sdk.js";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+    </script> -->
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - escombrera
+  - Herramienta1
+  - nivelOp
+  - hacha
+  - Herramienta 3
+  - Herramienta 5
+  - Herramienta 4
+  - Arboles
+  - arbusto
+  - escombro1
+  - escombro4
+  - escombro2
+  - Herramienta 6
+  - Retro
+  - volqueta
+  - estacaWay
+  - misionNivel
+  - palaCarretilla
+  - Tierra
+  - WaypointTierra
+  - nivelZoom
+  - WayPointTierraExcavadora
+  - escom
+  - ayudaCaer
+  - excavadora
+  - NPC
+  - Retroexcavadora
+  - PuntoExcavacion
+  - PuntoPico
+  - ZonaAplicacion
+  - ZonaEstructura
+  - ZonaEncofrado
+  - ZonaFundicion
+  - ZonaContrapiso
+  - ZonaTablero
+  - ZonaPuntalesVigas
+  - ZonaEstructuraVigas
+  - ZonaTablerosVigas
+  - ZonaPuntalesLosa
+  - ZonaTablerosLosa
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - ponitss
+  - Water
+  - UI
+  - retroexcavadora
+  - points
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
